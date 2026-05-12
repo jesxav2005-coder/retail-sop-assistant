@@ -1,0 +1,21 @@
+CANCELLATION SOP
+
+1. Customers must provide a valid order ID for cancellation.
+
+2. Orders can be cancelled only before shipment processing starts.
+
+3. Cancellation requests should be submitted within 24 hours of ordering.
+
+4. Once the order is shipped, cancellation is not permitted.
+
+5. Approved cancellations will be refunded within 5 business days.
+
+6. Digital payment refunds are processed to the original payment method.
+
+7. Cash on Delivery orders can be cancelled directly from the order portal.
+
+8. Cancellation abuse or repeated misuse should be reported to management.
+
+9. System-generated cancellation logs must be maintained for records.
+
+10. Escalate payment-related cancellation issues to the cashier team.

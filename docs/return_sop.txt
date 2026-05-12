@@ -1,0 +1,7 @@
+Return SOP
+
+1. Verify customer receipt.
+2. Confirm the return is within 7 days.
+3. Inspect product condition.
+4. Process refund in billing system.
+5. Update inventory stock.

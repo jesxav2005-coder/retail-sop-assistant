@@ -1,0 +1,21 @@
+STOCK MANAGEMENT SOP
+
+1. Stock levels must be updated at the end of every business day.
+
+2. Damaged products should be separated from active inventory.
+
+3. Out-of-stock products must be reported to the manager immediately.
+
+4. Inventory mismatch should be investigated within 24 hours.
+
+5. Incoming stock must be verified against supplier invoices.
+
+6. Expired or defective products must not be placed on shelves.
+
+7. High-demand products should be restocked on priority.
+
+8. Warehouse access is restricted to authorized employees only.
+
+9. Weekly inventory audits should be conducted regularly.
+
+10. Stock adjustment approvals require manager authorization.

@@ -1,0 +1,28 @@
+ORDERING SOP
+
+1. Customer selects products.
+2. Staff confirms product availability.
+3. Order is placed in the billing system.
+4. Payment is collected.
+5. Delivery date is shared with customer.
+
+RETURN SOP
+
+1. Customer must provide bill receipt.
+2. Product must be returned within 7 days.
+3. Product should not be damaged.
+4. Staff verifies product condition.
+5. Refund is processed after approval.
+
+CANCELLATION SOP
+
+1. Order cancellation is allowed before shipping.
+2. Customer must provide order ID.
+3. Refund will be processed within 5 working days.
+
+STOCK SOP
+
+1. Staff checks stock every morning.
+2. Low stock items must be reported.
+3. Damaged products should be removed from shelves.
+4. Stock records should be updated daily.

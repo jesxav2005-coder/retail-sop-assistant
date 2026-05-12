@@ -1,0 +1,21 @@
+BILLING RULES
+
+1. Employees cannot apply unauthorized discounts.
+
+2. Every completed transaction must generate a receipt.
+
+3. GST and taxes must be calculated automatically by the system.
+
+4. Split payments are allowed only for approved payment methods.
+
+5. Refund transactions require supervisor approval.
+
+6. Billing terminals should be locked when unattended.
+
+7. Manual billing entries must be recorded separately.
+
+8. Payment gateway downtime should be reported immediately.
+
+9. All billing exceptions must be logged in the audit system.
+
+10. End-of-day cash reconciliation is mandatory.

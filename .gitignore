@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+*.db
+*.sqlite
+*.sqlite3
+*.log
+feedback_logs.txt
+
+retail-sop-assistant-mentor.zip
+faiss_index/
+
+.env
+.DS_Store

@@ -1,0 +1,7 @@
+Billing SOP
+
+1. Verify scanned items.
+2. Confirm discount eligibility.
+3. Generate invoice.
+4. Accept payment.
+5. Send receipt to customer.

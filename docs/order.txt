@@ -1,0 +1,21 @@
+ORDERING SOP
+
+1. Customers must provide accurate delivery information during ordering.
+
+2. Orders should be confirmed before payment processing.
+
+3. Bulk orders may require manager approval.
+
+4. Incorrect address issues must be verified with the customer immediately.
+
+5. Orders with payment confirmation should move to processing status.
+
+6. Delayed orders should be communicated to customers proactively.
+
+7. Order modification is allowed only before packaging starts.
+
+8. Duplicate orders must be flagged and reviewed manually.
+
+9. Suspicious or fraudulent orders should be escalated to management.
+
+10. Maintain digital logs for all completed orders.

@@ -1,0 +1,21 @@
+BILLING SOP
+
+1. Verify product barcode before billing every item.
+
+2. Ensure quantity and pricing are correct before final checkout.
+
+3. Discounts and coupons must be validated before applying.
+
+4. Manual price override requires cashier approval.
+
+5. Failed payment attempts should be retried once.
+
+6. If payment still fails, escalate to billing support staff.
+
+7. Printed receipts must be provided to customers after payment.
+
+8. Billing mismatch complaints should be documented immediately.
+
+9. Refund billing adjustments require authorization from the manager.
+
+10. Daily billing reports must be generated at closing time.

@@ -1,0 +1,21 @@
+RETURNS SOP
+
+1. Customers can return products within 7 days from the purchase date.
+
+2. The product must be unused, undamaged, and in original packaging.
+
+3. Original bill or invoice is mandatory for processing returns.
+
+4. Products without valid proof of purchase cannot be accepted.
+
+5. Refunds are processed only after quality verification.
+
+6. Damaged or defective products must be inspected by store staff.
+
+7. Refund amount will be credited within 5 business days.
+
+8. Exchange requests are allowed based on stock availability.
+
+9. Items purchased during clearance sales are non-returnable.
+
+10. Escalate unusual return disputes to the store manager.

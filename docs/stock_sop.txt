@@ -1,0 +1,7 @@
+Stock SOP
+
+1. Verify incoming stock quantity.
+2. Update warehouse inventory.
+3. Label products properly.
+4. Move items to shelves.
+5. Monitor low-stock alerts.
